@@ -1,0 +1,9 @@
+version: "0.2"
+ignorePaths:
+  - "cspell-words.txt"
+dictionaryDefinitions:
+  - name: cspell-words
+    path: "./cspell-words.txt"
+    addWords: true
+dictionaries:
+  - cspell-words
